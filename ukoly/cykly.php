@@ -50,5 +50,29 @@ for($i = 1; $i <= 100; $i++) {
 
 echo $sum;
 
+// Ukol E
+
+echo "<br>";
+
+$counter = 10;
+
+while($counter > 0) {
+    echo "<br>";
+    echo "$counter";
+    $counter--;
+}
+
+echo "<br>";
+echo "Hotovo!";
+echo "<br>";
+echo "<br>";
+
+// Ukol G
+
+$i = 1;
+while ($i <= 5) {
+    echo "$i<br>";
+    $i++;
+}
 
 ?>
