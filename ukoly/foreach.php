@@ -80,4 +80,21 @@ foreach($temperatures as $temperature) {
 }
 echo "Pocet dnu je " . $pocetDnu;
 
+echo "<br>";
+echo "<br>";
+
+// Ukol E
+
+$product = [
+    "Nazev" => "Kebab",
+    "Kategorie" => "Jidlo",
+    "Cena" => 150,
+    "Skladem" => 999
+];
+
+foreach($product as $parametr => $value) {
+    echo $parametr . " " . $value;
+    echo "<br>";
+}
+
 ?>
