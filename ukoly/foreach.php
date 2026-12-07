@@ -97,4 +97,30 @@ foreach($product as $parametr => $value) {
     echo "<br>";
 }
 
+echo "<br>";
+
+// Ukol F
+
+$coupons = ["LETO20", "STUDENT15", "VIP50"];
+$enteredCoupon = "STUDENT15";
+
+if(in_array($enteredCoupon, $coupons)) {
+    echo "Kupon je platny";
+} else {
+    echo "Kupon je neplatny";
+}
+
+echo "<br>";
+echo "<br>";
+
+// Ukol G
+
+$points = [12, 18, 25, 30];
+
+foreach ($points as $point) {
+    echo "Body: $point<br>";
+}
+
+echo "Poslední hodnota: " . $points[sizeof($points) - 1];
+
 ?>
